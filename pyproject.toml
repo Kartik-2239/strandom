@@ -1,0 +1,9 @@
+[project]
+name = "strandom"
+version = "0.1.0"
+description = "Small Python random library built around a Mersenne Twister style generator."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "yfinance>=1.4.1",
+]
